@@ -1,1 +1,3 @@
-Welcome to the benchmark-docs wiki!
+  欢迎来到zhishuedu.com 知数堂的 性能测试收集版本库。
+  这里主要做一些新硬件测试评估或是一些测试方法。
+  如果你对测试有兴趣，可以加入QQ群： 480110023  
